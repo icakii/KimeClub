@@ -86,18 +86,18 @@
     }
   },
   "paymentShowcase": {
-    "title": "Pay your fee online",
-    "body": "Monthly fees are paid straight from the app or the website, in seconds — no cash in envelopes, no bank transfers to chase, no awkward reminders.",
+    "title": "Fees under control",
+    "body": "Fees are paid at the club and the coach marks them with one tap. Parents see right away in the app until when it is paid.",
     "points": {
-      "instant": "Pay by card in a few taps, from your phone or computer",
-      "anywhere": "Works the same in the app and on the website",
-      "status": "Your status flips to paid the moment it goes through"
+      "instant": "The coach marks \"Paid\" with one tap",
+      "anywhere": "See the status in the app and on the site",
+      "status": "Every month shows in the history"
     },
     "mock": {
       "label": "Monthly fee",
       "period": "October · Advanced group",
       "stamp": "Paid",
-      "cta": "Pay now",
+      "cta": "Paid at the club",
       "history": "History",
       "sep": "September",
       "aug": "August"
