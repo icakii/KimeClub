@@ -58,6 +58,27 @@ export function Contact() {
             </span>
           </Reveal>
         </div>
+
+        {/* Students and parents: into the shared Tatami app, or sign up with the club code. */}
+        <Reveal className="mt-10 rounded-2xl border border-ink/10 bg-shiro/95 p-8 text-center shadow-[0_20px_40px_-28px_rgba(31,27,22,0.5)] lg:text-left">
+          <p className="font-display text-sm uppercase tracking-[0.25em] text-aka-text">{t('contact.members.title')}</p>
+          <p className="mt-2 text-ink/75">{t('contact.members.body')}</p>
+          <div className="mt-5 flex flex-wrap justify-center gap-3 lg:justify-start">
+            <a
+              href="https://app.tatamistudio.net/kime"
+              className="inline-block rounded-md bg-aka px-6 py-3 font-display text-sm uppercase tracking-wide text-shiro transition-colors hover:bg-ink"
+            >
+              {t('contact.members.app')}
+            </a>
+            <a
+              href="https://app.tatamistudio.net/register"
+              className="inline-block rounded-md border-2 border-ink/20 px-6 py-3 font-display text-sm uppercase tracking-wide text-ink transition-colors hover:border-aka-text hover:text-aka-text"
+            >
+              {t('contact.members.register')}
+            </a>
+          </div>
+          <p className="mt-3 text-xs text-ink/55">{t('contact.members.hint')}</p>
+        </Reveal>
       </div>
     </section>
   )

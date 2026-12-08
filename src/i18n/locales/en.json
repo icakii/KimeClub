@@ -146,7 +146,14 @@
     "address": "Bul. Todor Kableshkov, near Mall Bulgaria, Sofia",
     "phone": "+359 88 123 4567",
     "email": "info@kime.demo",
-    "viewOnMaps": "View on Google Maps"
+    "viewOnMaps": "View on Google Maps",
+    "members": {
+      "title": "For students and parents",
+      "body": "Schedule, paid fees, attendance, belts and club news in the app.",
+      "app": "Open the app",
+      "register": "Register",
+      "hint": "To register you need the club code. Your coach will give it to you."
+    }
   },
   "footer": {
     "privacy": "Privacy",
